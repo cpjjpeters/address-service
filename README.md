@@ -4,7 +4,7 @@ A Spring Boot microservice that provides address information for employees using
 
 ## Overview
 
-The Address Service is a microservice built with Spring Boot 3.1.5 that retrieves address information based on employee IDs. It demonstrates the use of native SQL queries with JPA, ModelMapper for object mapping, and RESTful API design patterns.
+The Address Service is a microservice built with Spring Boot 3.1.5 that retrieves address information based on employee IDs.
 
 ## Architecture
 
